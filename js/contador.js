@@ -1,6 +1,6 @@
-// Fecha de activación: 6 de enero de 2027 a las 14:00
+// Fecha de activación: 7 de enero de 2027 a las 18:29:50. Posterior a esa fecha hay cuenta de 10 segundos atras siempre
 // (hora local del dispositivo).
-const fechaObjetivo = new Date(2020, 0, 6, 14, 0, 0);
+const fechaObjetivo = new Date(2027, 0, 7, 18, 29, 50);
 
 const ids = {
   dias: document.getElementById("dias"),
