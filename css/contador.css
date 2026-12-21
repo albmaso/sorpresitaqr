@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+  padding: 22px; font-family: Arial, sans-serif; color: #fff;
+  background: radial-gradient(circle at 75% 20%, #174c60 0, #0b2638 38%, #050b13 100%);
+}
+.contenedor {
+  width: 100%; max-width: 900px; padding: clamp(30px, 6vw, 65px) 25px;
+  text-align: center; background: rgba(2, 10, 19, .78);
+  border: 1px solid rgba(244, 198, 106, .45); box-shadow: 0 20px 80px #0009;
+}
+.etiqueta { color: #f4c66a; letter-spacing: 5px; font-size: 12px; }
+h1 { margin: 25px 0; font-size: clamp(32px, 6vw, 65px); letter-spacing: 4px; }
+.descripcion { max-width: 580px; margin: 0 auto 38px; color: #b7c5ce; line-height: 1.7; }
+.contador { display: grid; grid-template-columns: repeat(4, 1fr); gap: 13px; margin-bottom: 32px; }
+.unidad { padding: 20px 8px; background: #050d17; border: 1px solid #b78c4455; }
+.unidad span {
+  display: block; color: #f4c66a; font: bold clamp(35px, 7vw, 72px)/1.1 "Courier New", monospace;
+  text-shadow: 0 0 16px #f4c66a66;
+}
+.unidad label { display: block; margin-top: 10px; color: #aab8c1; font-size: 10px; letter-spacing: 3px; }
+.fecha { color: #9eacb6; font-size: 12px; letter-spacing: 2px; font-weight: bold }
+button {
+  display: none; margin: 28px auto 0; padding: 18px 28px; border: 0;
+  background: #f4c66a; color: #15212a; font-weight: bold; letter-spacing: 2px; cursor: pointer;
+  transition: .25s;
+}
+button:hover { transform: translateY(-3px); background: #ffdc91; }
+@media (max-width: 550px) {
+  .contador { grid-template-columns: repeat(2, 1fr); }
+  .contenedor { padding: 35px 17px; }
+}
+/* Transición de salida del contador */
+.contador {
+  opacity: 1;
+  transform: scale(1);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.contador-desaparecer {
+  opacity: 0;
+  transform: scale(0.85);
+  pointer-events: none;
+}
+
+/* Transición del texto */
+.descripcion {
+  transition: opacity 0.5s ease;
+}
+
+.texto-desaparecer {
+  opacity: 0;
+}
+
+.texto-aparecer {
+  opacity: 1;
+}
+
+/* Entrada progresiva del botón */
+#botonContinuar {
+  opacity: 0;
+  transform: translateY(15px);
+  transition: opacity 0.7s ease, transform 0.7s ease;
+}
+
+#botonContinuar.boton-visible {
+  opacity: 1;
+  transform: translateY(0);
+}

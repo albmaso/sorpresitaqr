@@ -1,0 +1,71 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; min-height: 100vh; display: flex; justify-content: center; align-items: center;
+  padding: 22px; font-family: Arial, sans-serif; color: #fff;
+  background: radial-gradient(circle at center, #482342, #1b1025 62%, #090711);
+}
+.contenedor {
+  width: 100%; max-width: 750px; padding: clamp(30px, 6vw, 55px) 25px; text-align: center;
+  border: 1px solid #ff69b466; background: #140a1ebd; box-shadow: 0 0 55px #ff149322;
+}
+.destello { color: #ff70bc; font-size: 55px; animation: brillo 2s infinite alternate; }
+.etiqueta { color: #ff8ac8; font-size: 12px; letter-spacing: 5px; margin: 18px 0 35px; }
+h1 { font-size: clamp(36px, 7vw, 65px); line-height: 1.1; letter-spacing: 3px; }
+.separador { width: 100px; height: 3px; background: #ff70bc; margin: 32px auto; }
+.mensaje { font-size: 32px; color: #ff9bce; }
+.mensaje-secundario { color: #dfd0e0; line-height: 1.8; font-size: 20px; margin: 28px 0; }
+h2 { font-size: clamp(18px, 4vw, 25px); margin: 38px 0; letter-spacing: 2px; }
+button {
+  padding: 19px 27px; border: 0; color: white; background: #ed4ca2; font-weight: bold;
+  letter-spacing: 1.5px; cursor: pointer; box-shadow: 0 0 22px #ed4ca266; transition: .25s;
+}
+button:hover { transform: scale(1.05); background: #ff70bc; }
+.pie { margin-top: 42px; color: #b99ab9; font-size: 10px; letter-spacing: 3px; }
+@keyframes brillo { from { opacity: .5; transform: scale(.9); } to { opacity: 1; transform: scale(1.15); } }
+
+
+
+/* Transición de salida hacia la revelación */
+body::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9999;
+  pointer-events: none;
+  background: #160b20;
+  opacity: 0;
+  transition: opacity 1.2s ease-in-out;
+}
+body.saliendo::after {
+  opacity: 1;
+}
+button:disabled {
+  cursor: wait;
+  opacity: .85;
+}
+@media (prefers-reduced-motion: reduce) {
+  body::after { transition-duration: .01ms; }
+}
+
+/* Botón SÍ deshabilitado inicialmente */
+button:disabled {
+  background: #777;
+  color: #ccc;
+  cursor: not-allowed;
+  opacity: 0.55;
+  box-shadow: none;
+  transform: none;
+}
+
+/* Evita el efecto hover mientras está deshabilitado */
+button:disabled:hover {
+  background: #777;
+  transform: none;
+}
+
+/* Aspecto del botón cuando se desbloquea */
+button:not(:disabled) {
+  transition: background 0.3s ease,
+              transform 0.3s ease,
+              opacity 0.3s ease;
+}

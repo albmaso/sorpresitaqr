@@ -1,0 +1,54 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: Arial, sans-serif; color: #3c2941; background: #fff4f8; }
+.portada {
+  min-height: 510px; display: flex; align-items: end; padding: clamp(30px, 7vw, 75px);
+  color: white; background:
+    linear-gradient(0deg, #32172fdd, #32172f22),
+    url("../imagenes/portada.jpg") center/cover,
+    linear-gradient(135deg, #8c4778, #f2a5bf);
+}
+.portada-contenido { width: 100%; max-width: 950px; margin: auto; }
+.sello { color: #ffe2ee; letter-spacing: 4px; font-size: 12px; }
+h1 { margin: 18px 0; font: normal clamp(54px, 10vw, 105px)/.95 Georgia, serif; }
+.portada p { max-width: 560px; font-size: 18px; line-height: 1.6; }
+main { max-width: 1050px; margin: auto; padding: 55px 24px 75px; }
+.revelacion { text-align: center; max-width: 780px; margin: 0 auto 55px; }
+.sobretitulo { color: #d34d91; font-size: 12px; letter-spacing: 4px; font-weight: bold; }
+h2 { color: #a73579; font: normal clamp(28px, 5vw, 43px) Georgia, serif; }
+.revelacion p:not(.sobretitulo) { line-height: 1.8; }
+.corazon { color: #e85b9e; font-size: 35px; margin-top: 20px; }
+.bloques { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; margin: 45px 0 65px; }
+.tarjeta { padding: 27px; background: white; border-radius: 12px; box-shadow: 0 12px 30px #7c365015; border-top: 4px solid #e987b6; }
+.tarjeta span { font-size: 28px; }
+.tarjeta h3 { color: #a73579; letter-spacing: 1px; }
+.tarjeta p { line-height: 1.65; }
+.galeria { text-align: center; }
+.texto{font-size: 22px;}
+.imagenes { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+figure { margin: 0; background: white; padding: 10px 10px 16px; border-radius: 10px; box-shadow: 0 10px 25px #7c365015; }
+.imagenes img { width: 100%; aspect-ratio: 4/3; object-fit: cover; display: block; background: #ead4e0; }
+figcaption { padding-top: 12px; color: #8a5273; }
+.dedicatoria { margin: 65px auto 0; padding: 38px 25px; text-align: center; background: #f9dce9; border-radius: 14px; }
+.dedicatoria > p:first-child { color: #a73579; letter-spacing: 2px; font-size: 11px; }
+.dedicatoria h2 { margin: 15px 0; }
+.volver { display: inline-block; margin-top: 35px; color: #a73579; text-decoration: none; font-weight: bold; }
+footer { padding: 27px 15px; text-align: center; color: white; background: #542344; font-size: 11px; letter-spacing: 2px; }
+@media (max-width: 700px) {
+  .bloques { grid-template-columns: 1fr; }
+  .imagenes { grid-template-columns: 1fr; }
+  .portada { min-height: 420px; }
+}
+
+
+/* Entrada suave de la página de revelación */
+body {
+  animation: entradaRevelacion 1.1s ease both;
+}
+@keyframes entradaRevelacion {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@media (prefers-reduced-motion: reduce) {
+  body { animation: none; }
+}
+

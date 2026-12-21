@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Estás preparada?</title>
+  <link rel="stylesheet" href="css/preparate.css">
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+  <main class="contenedor">
+
+    <div class="destello">✦</div>
+
+    <p class="etiqueta">OPERACIÓN: CU-ERRE DESBLOQUEADA</p>
+
+    <h1>¡HA LLEGADO<br>EL MOMENTO!</h1>
+
+    <div class="separador"></div>
+
+    <p class="mensaje">
+      La cuenta atrás ha terminado.
+    </p>
+
+    <p class="mensaje-secundario">
+      Llevas mucho tiempo esperando este momento y me sorprende que hayas aguantado...
+      <br><br>
+      <br>
+      Tenemos algo muy especial preparado para ti.
+      <br><br>
+      Un viaje, una aventura y una experiencia que esperamos que nunca olvides.
+    </p>
+
+    <h2>¿ESTÁS PREPARADA PARA LA SORPRESA?</h2>
+
+    <!-- Botón inicialmente deshabilitado -->
+    <button id="botonSorpresa" disabled>
+      ¡SÍ, QUIERO DESCUBRIRLO!
+    </button>
+
+    <button id="botonPaso">
+      ¡NO, AHORA PASO!
+    </button>
+
+    <p class="pie">
+      TU AVENTURA ESTÁ A PUNTO DE COMENZAR
+    </p>
+
+  </main>
+
+  <script>
+
+    const botonSorpresa = document.getElementById("botonSorpresa");
+    const botonPaso = document.getElementById("botonPaso");
+
+    // Botón SÍ: inicialmente deshabilitado.
+    botonSorpresa.addEventListener("click", () => {
+
+      if (botonSorpresa.disabled) return;
+
+      window.location.href = "informacion.html";
+
+    });
+
+    // Botón NO: muestra el mensaje y después desbloquea el SÍ.
+    botonPaso.addEventListener("click", () => {
+
+      Swal.fire({
+        icon: "question",
+        title: "¿EN SERIOOO?",
+        text: "¡NO TE LO CREES NI TÚ!"
+      }).then(() => {
+
+        // Se activa cuando se cierra la ventana emergente.
+        botonSorpresa.disabled = false;
+
+        // Opcional: desplaza la atención hacia el botón activado.
+        botonSorpresa.focus();
+
+      });
+
+    });
+
+  </script>
+
+</body>
+</html>

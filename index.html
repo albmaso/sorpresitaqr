@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Operación: CU-ERRE</title>
+  <link rel="stylesheet" href="css/contador.css">
+</head>
+<body>
+  <main class="contenedor">
+    <div class="etiqueta">OPERACIÓN CU-ERRE</div>
+    <h1 class="message">LA CUENTA ATRÁS ESTÁ EN MARCHA</h1>
+
+    <p class="descripcion" id="descripcion">
+      Una sorpresa te está esperando y su contenido permanecerá en secreto hasta que se agote el tiempo.
+    </p>
+
+    <section class="contador" id="contador" aria-label="Tiempo restante">
+      <div class="unidad">
+        <span id="dias">000</span>
+        <label>DÍAS</label>
+      </div>
+      <div class="unidad">
+        <span id="horas">00</span>
+        <label>HORAS</label>
+      </div>
+      <div class="unidad">
+        <span id="minutos">00</span>
+        <label>MINUTOS</label>
+      </div>
+      <div class="unidad">
+        <span id="segundos">00</span>
+        <label>SEGUNDOS</label>
+      </div>
+    </section>
+
+    <p class="fecha">
+      FECHA DE ACTIVACIÓN: 6 · ENERO · 2027 · 14:00 horas
+    </p>
+
+    <button id="botonContinuar">
+      EL MOMENTO HA LLEGADO →
+    </button>
+  </main>
+
+  <script src="js/contador.js"></script>
+</body>
+</html>

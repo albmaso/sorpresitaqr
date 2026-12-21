@@ -1,0 +1,45 @@
+PROYECTO: SORPRESA AITANA - LISBOA
+
+Para verlo en local:
+1. Descarga y descomprime este ZIP.
+2. Abre la carpeta cuenta_atras_aitana.
+3. Haz doble clic en index.html. Se abrirá en tu navegador.
+
+Páginas:
+- index.html: cuenta atrás hasta el 13 de enero de 2027 a las 00:00.
+- preparate.html: pantalla intermedia de suspense.
+- informacion.html: revelación del viaje a Lisboa y el concierto de Aitana.
+
+Datos incluidos:
+- Viaje: del 5 al 7 de febrero de 2027.
+- Concierto: sábado 6 de febrero de 2027.
+- La página de revelación tiene un tono alegre y adecuado para una niña de 9 años.
+
+Imágenes:
+Copia tus JPG en la carpeta imagenes y llámalos:
+- portada.jpg (imagen de cabecera)
+- foto1.jpg
+- foto2.jpg
+
+Personalización:
+Puedes editar informacion.html para añadir el recinto, transporte, alojamiento
+y cualquier detalle adicional del viaje.
+
+Prueba rápida:
+Para ver el flujo completo sin esperar, abre js/contador.js y cambia temporalmente:
+new Date(2027, 0, 13, 0, 0, 0)
+por:
+new Date(2020, 0, 13, 0, 0, 0)
+Recarga index.html. Después restaura la fecha original.
+
+IMPORTANTE:
+La fecha de la cuenta atrás se interpreta a las 00:00 de la zona horaria
+local del dispositivo. La página intermedia y la de información son accesibles
+si alguien conoce directamente sus nombres de archivo.
+
+
+CAMBIO DE ESTA VERSION:
+Al pulsar "¡SÍ, QUIERO DESCUBRIRLO!" en preparate.html, la pantalla se oscurece
+progresivamente durante aproximadamente 1,3 segundos antes de abrir informacion.html.
+La página de revelación también aparece con una entrada suave. No se han cambiado
+los textos ni las imágenes personalizadas.
