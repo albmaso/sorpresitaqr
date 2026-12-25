@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <script>
+    const fechaLiberacion = new Date(2027, 0, 7, 18, 30, 0);
+    if (new Date() < fechaLiberacion){
+      window.location.replace("index.html");
+    }
+  </script>
   <title>¿Estás preparada?</title>
   <link rel="stylesheet" href="css/preparate.css">
   <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
